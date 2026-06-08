@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Smart Customer Management System</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Smart Customer Management System</h1>
+
+        <div class="form-box">
+
+            <input type="text" id="name" placeholder="Name">
+
+            <input type="email" id="email" placeholder="Email">
+
+            <input type="number" id="age" placeholder="Age">
+
+            <input type="number" id="income" placeholder="Income">
+
+            <input type="number"
+                   id="purchase_count"
+                   placeholder="Purchase Count">
+
+            <input type="text" id="city" placeholder="City">
+
+            <button onclick="addCustomer()">
+                Add Customer
+            </button>
+
+            <button onclick="predictCustomer()">
+                Predict VIP Customer
+            </button>
+
+            <h3 id="predictionResult"></h3>
+
+        </div>
+
+        <hr>
+
+        <h2>Customer List</h2>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>City</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="customerTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>
